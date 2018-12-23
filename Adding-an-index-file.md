@@ -3,4 +3,4 @@ Go to the config.xml. In the config body, just create an index tag. You can spec
 ```xml
 <config>
     <index href="yoursubfolder/index.php" />
-</config>```
+</config>
